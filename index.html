@@ -1,196 +1,303 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Restaurant</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Restaurant</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family:'Poppins',sans-serif;
-    }
+<style>
 
-    body{
-      background:#0d0d0d;
-      color:white;
-      overflow-x:hidden;
-    }
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
 
-    a{
-      text-decoration:none;
-      color:inherit;
-    }
+body{
+  background:#0d0d0d;
+  color:white;
+  overflow-x:hidden;
+}
 
-    .container{
-      width:100%;
-      min-height:100vh;
-    }
+a{
+  text-decoration:none;
+  color:inherit;
+}
 
-    /* NAVBAR */
+.container{
+  width:100%;
+  min-height:100vh;
+}
 
-    nav{
-      width:100%;
-      position:fixed;
-      top:0;
-      left:0;
-      z-index:1000;
-      padding:20px 8%;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      backdrop-filter:blur(12px);
-      background:rgba(0,0,0,0.35);
-    }
+/* NAVBAR */
 
-    .logo{
-      font-size:32px;
-      font-weight:700;
-      letter-spacing:2px;
-      color:#f5c16c;
-    }
+nav{
+  width:100%;
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:1000;
+  padding:20px 8%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  backdrop-filter:blur(12px);
+  background:rgba(0,0,0,0.35);
+}
 
-    .nav-links{
-      display:flex;
-      gap:35px;
-    }
+.logo{
+  font-size:32px;
+  font-weight:700;
+  letter-spacing:2px;
+  color:#f5c16c;
+}
 
-    .nav-links a{
-      color:white;
-      font-size:15px;
-      transition:0.3s;
-    }
+.nav-links{
+  display:flex;
+  gap:35px;
+}
 
-    .nav-links a:hover{
-      color:#f5c16c;
-    }
+.nav-links a{
+  color:white;
+  font-size:15px;
+  transition:0.3s;
+}
 
-    .reserve-btn{
-      padding:12px 24px;
-      background:#f5c16c;
-      border:none;
-      border-radius:10px;
-      color:black;
-      font-weight:600;
-      cursor:pointer;
-      transition:0.3s;
-    }
+.nav-links a:hover{
+  color:#f5c16c;
+}
 
-    .reserve-btn:hover{
-      transform:translateY(-3px);
-    }
+.reserve-btn{
+  padding:12px 24px;
+  background:#f5c16c;
+  border:none;
+  border-radius:10px;
+  color:black;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
 
-    /* HERO */
+.reserve-btn:hover{
+  transform:translateY(-3px);
+}
 
-    .hero{
-      width:100%;
-      min-height:100vh;
-      display:flex;
-      align-items:center;
-      padding:120px 8% 50px;
-      background:
-      linear-gradient(to right, rgba(0,0,0,0.85), rgba(0,0,0,0.45)),
-      url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop');
-      background-size:cover;
-      background-position:center;
-    }
+/* HERO */
 
-    .hero-content{
-      max-width:650px;
-    }
+.hero{
+  width:100%;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  padding:120px 8% 50px;
+  background:
+  linear-gradient(to right, rgba(0,0,0,0.85), rgba(0,0,0,0.45)),
+  url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+}
 
-    .hero h4{
-      color:#f5c16c;
-      margin-bottom:15px;
-      letter-spacing:2px;
-    }
+.hero-content{
+  max-width:650px;
+}
 
-    .hero h1{
-      font-size:72px;
-      line-height:1.1;
-      margin-bottom:25px;
-    }
+.hero h4{
+  color:#f5c16c;
+  margin-bottom:15px;
+  letter-spacing:2px;
+}
 
-    .hero p{
-      color:#d0d0d0;
-      line-height:1.8;
-      margin-bottom:35px;
-      font-size:17px;
-    }
+.hero h1{
+  font-size:72px;
+  line-height:1.1;
+  margin-bottom:25px;
+}
 
-    .hero-buttons{
-      display:flex;
-      gap:20px;
-      flex-wrap:wrap;
-    }
+.hero p{
+  color:#d0d0d0;
+  line-height:1.8;
+  margin-bottom:35px;
+  font-size:17px;
+}
 
-    .btn-primary{
-      padding:15px 30px;
-      background:#f5c16c;
-      border-radius:12px;
-      color:black;
-      font-weight:600;
-      transition:0.3s;
-    }
+.hero-buttons{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
 
-    .btn-secondary{
-      padding:15px 30px;
-      border:1px solid #f5c16c;
-      border-radius:12px;
-      color:#f5c16c;
-      transition:0.3s;
-    }
+.btn-primary{
+  padding:15px 30px;
+  background:#f5c16c;
+  border-radius:12px;
+  color:black;
+  font-weight:600;
+  transition:0.3s;
+}
 
-    .btn-primary:hover,
-    .btn-secondary:hover{
-      transform:translateY(-3px);
-    }
+.btn-secondary{
+  padding:15px 30px;
+  border:1px solid #f5c16c;
+  border-radius:12px;
+  color:#f5c16c;
+  transition:0.3s;
+}
 
-    /* SECTION */
+.btn-primary:hover,
+.btn-secondary:hover{
+  transform:translateY(-3px);
+}
 
-    section{
-      padding:100px 8%;
-    }
+/* SECTION */
 
-    .section-title{
-      text-align:center;
-      margin-bottom:60px;
-    }
+section{
+  padding:100px 8%;
+}
 
-    .section-title h2{
-      font-size:45px;
-      margin-bottom:15px;
-    }
+.section-title{
+  text-align:center;
+  margin-bottom:60px;
+}
 
-    .section-title p{
-      color:#bdbdbd;
-    }
+.section-title h2{
+  font-size:45px;
+  margin-bottom:15px;
+}
 
-    /* CARDS */
+.section-title p{
+  color:#bdbdbd;
+}
 
-    .cards{
+/* MENU */
+
+.cards{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
   gap:30px;
 }
 
-/* MOBILE HORIZONTAL SCROLL */
+.card{
+  background:#161616;
+  border-radius:25px;
+  overflow:hidden;
+  transition:0.4s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:25px;
+}
+
+.card-content h3{
+  margin-bottom:12px;
+  font-size:24px;
+}
+
+.card-content p{
+  color:#bdbdbd;
+}
+
+.price{
+  color:#f5c16c;
+  font-size:22px;
+  font-weight:600;
+  margin-top:15px;
+}
+
+/* ABOUT */
+
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+.about img{
+  width:100%;
+  border-radius:30px;
+}
+
+.about-content h2{
+  font-size:50px;
+  margin-bottom:25px;
+}
+
+.about-content p{
+  color:#bdbdbd;
+  line-height:1.9;
+  margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#090909;
+  padding:60px 8%;
+  text-align:center;
+  border-top:1px solid rgba(255,255,255,0.05);
+}
+
+footer h2{
+  color:#f5c16c;
+  margin-bottom:20px;
+  font-size:40px;
+}
+
+footer p{
+  color:#bdbdbd;
+  margin-bottom:10px;
+}
+
+/* TABLET */
+
+@media(max-width:900px){
+
+  .hero h1{
+    font-size:50px;
+  }
+
+  .about{
+    grid-template-columns:1fr;
+  }
+
+  nav{
+    padding:18px 5%;
+  }
+
+  .nav-links{
+    display:none;
+  }
+
+  section{
+    padding:80px 5%;
+  }
+}
+
+/* MOBILE */
 
 @media(max-width:768px){
 
   .cards{
     display:flex;
     overflow-x:auto;
-    gap:18px;
+    gap:16px;
     padding-bottom:10px;
     scroll-snap-type:x mandatory;
-
-    /* Hide scrollbar */
     scrollbar-width:none;
   }
 
@@ -199,277 +306,206 @@
   }
 
   .card{
-    min-width:260px;
+    min-width:72%;
+    max-width:72%;
     flex:0 0 auto;
     scroll-snap-align:start;
+    border-radius:18px;
+  }
+
+  .card img{
+    height:180px;
+  }
+
+  .card-content{
+    padding:16px;
+  }
+
+  .card-content h3{
+    font-size:18px;
+    margin-bottom:8px;
+  }
+
+  .card-content p{
+    font-size:13px;
+    line-height:1.5;
+  }
+
+  .price{
+    font-size:18px;
+    margin-top:10px;
+  }
+
+  .hero{
+    padding:120px 5% 70px;
+  }
+
+  .hero h1{
+    font-size:42px;
+  }
+
+  .hero p{
+    font-size:15px;
+  }
+
+  .btn-primary,
+  .btn-secondary{
+    width:100%;
+    text-align:center;
+  }
+
+  .section-title h2{
+    font-size:34px;
   }
 }
-    .card{
-      background:#161616;
-      border-radius:25px;
-      overflow:hidden;
-      transition:0.4s;
-      border:1px solid rgba(255,255,255,0.05);
-    }
 
-    .card:hover{
-      transform:translateY(-10px);
-    }
-
-    .card img{
-      width:100%;
-      height:250px;
-      object-fit:cover;
-    }
-
-    .card-content{
-      padding:25px;
-    }
-
-    .card-content h3{
-      margin-bottom:12px;
-      font-size:24px;
-    }
-
-    .price{
-      color:#f5c16c;
-      font-size:22px;
-      font-weight:600;
-      margin-top:15px;
-    }
-
-    /* ABOUT */
-
-    .about{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:50px;
-      align-items:center;
-    }
-
-    .about img{
-      width:100%;
-      border-radius:30px;
-    }
-
-    .about-content h2{
-      font-size:50px;
-      margin-bottom:25px;
-    }
-
-    .about-content p{
-      color:#bdbdbd;
-      line-height:1.9;
-      margin-bottom:20px;
-    }
-
-    /* FOOTER */
-
-    footer{
-      background:#090909;
-      padding:60px 8%;
-      text-align:center;
-      border-top:1px solid rgba(255,255,255,0.05);
-    }
-
-    footer h2{
-      color:#f5c16c;
-      margin-bottom:20px;
-      font-size:40px;
-    }
-
-    footer p{
-      color:#bdbdbd;
-      margin-bottom:10px;
-    }
-
-    /* MOBILE */
-
-    @media(max-width:900px){
-
-      .hero h1{
-        font-size:50px;
-      }
-
-      .about{
-        grid-template-columns:1fr;
-      }
-
-      nav{
-        padding:18px 5%;
-      }
-
-      .nav-links{
-        display:none;
-      }
-
-      section{
-        padding:80px 5%;
-      }
-    }
-
-    @media(max-width:600px){
-
-      .hero{
-        padding:120px 5% 70px;
-      }
-
-      .hero h1{
-        font-size:42px;
-      }
-
-      .hero p{
-        font-size:15px;
-      }
-
-      .btn-primary,
-      .btn-secondary{
-        width:100%;
-        text-align:center;
-      }
-
-      .section-title h2{
-        font-size:34px;
-      }
-    }
-  </style>
+</style>
 </head>
+
 <body>
 
-  <div class="container">
+<div class="container">
 
-    <!-- NAVBAR -->
+  <!-- NAVBAR -->
 
-    <nav>
-      <div class="logo">Restaurant</div>
+  <nav>
 
-      <div class="nav-links">
-        <a href="#">Home</a>
-        <a href="#">Menu</a>
-        <a href="#">About</a>
-        <a href="#">Gallery</a>
-        <a href="#">Contact</a>
+    <div class="logo">Restaurant</div>
+
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">About</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <button class="reserve-btn">Reserve</button>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h4>PREMIUM FOOD EXPERIENCE</h4>
+
+      <h1>Where Quality Meets Flavor</h1>
+
+      <p>
+        Experience unforgettable dining with freshly prepared dishes,
+        premium ingredients, and an elegant atmosphere crafted for
+        food lovers.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">Book a Table</a>
+        <a href="#" class="btn-secondary">View Menu</a>
       </div>
 
-      <button class="reserve-btn">Reserve</button>
-    </nav>
+    </div>
 
-    <!-- HERO -->
+  </section>
 
-    <section class="hero">
+  <!-- MENU -->
 
-      <div class="hero-content">
+  <section>
 
-        <h4>PREMIUM FOOD EXPERIENCE</h4>
+    <div class="section-title">
+      <h2>Signature Dishes</h2>
+      <p>Carefully crafted by our expert chefs</p>
+    </div>
 
-        <h1>Where Quality Meets Flavor</h1>
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Ribeye Steak</h3>
+          <p>Perfectly grilled steak with seasonal vegetables.</p>
+          <div class="price">$42</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Italian Pizza</h3>
+          <p>Authentic wood-fired pizza with fresh toppings.</p>
+          <div class="price">$28</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Fresh Salmon</h3>
+          <p>Delicious salmon served with herbs and lemon.</p>
+          <div class="price">$35</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?q=80&w=1200&auto=format&fit=crop">
+        <div class="card-content">
+          <h3>Burger Combo</h3>
+          <p>Juicy burger with crispy fries and sauce.</p>
+          <div class="price">$20</div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section>
+
+    <div class="about">
+
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="about-content">
+
+        <h2>Passion for Great Food</h2>
 
         <p>
-          Experience unforgettable dining with freshly prepared dishes,
-          premium ingredients, and an elegant atmosphere crafted for
-          food lovers.
+          At Restaurant, we believe that food creates unforgettable
+          memories. Our chefs use premium ingredients and modern
+          cooking techniques to deliver exceptional taste.
         </p>
 
-        <div class="hero-buttons">
-          <a href="#" class="btn-primary">Book a Table</a>
-          <a href="#" class="btn-secondary">View Menu</a>
-        </div>
+        <p>
+          Whether it's a family dinner, romantic date, or celebration,
+          we provide a warm and luxurious dining atmosphere.
+        </p>
+
+        <a href="#" class="btn-primary">Read More</a>
 
       </div>
 
-    </section>
+    </div>
 
-    <!-- MENU -->
+  </section>
 
-    <section>
+  <!-- FOOTER -->
 
-      <div class="section-title">
-        <h2>Signature Dishes</h2>
-        <p>Carefully crafted by our expert chefs</p>
-      </div>
+  <footer>
 
-      <div class="cards">
+    <h2>Restaurant</h2>
 
-        <div class="card">
-          <img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1200&auto=format&fit=crop">
+    <p>123 Culinary Street, Food City</p>
 
-          <div class="card-content">
-            <h3>Ribeye Steak</h3>
-            <p>Perfectly grilled steak with seasonal vegetables.</p>
-            <div class="price">$42</div>
-          </div>
-        </div>
+    <p>Open Daily: 10 AM - 11 PM</p>
 
-        <div class="card">
-          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1200&auto=format&fit=crop">
+    <p>+91 8086035507</p>
 
-          <div class="card-content">
-            <h3>Italian Pizza</h3>
-            <p>Authentic wood-fired pizza with fresh toppings.</p>
-            <div class="price">$28</div>
-          </div>
-        </div>
+  </footer>
 
-        <div class="card">
-          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1200&auto=format&fit=crop">
-
-          <div class="card-content">
-            <h3>Fresh Salmon</h3>
-            <p>Delicious salmon served with herbs and lemon.</p>
-            <div class="price">$35</div>
-          </div>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- ABOUT -->
-
-    <section>
-
-      <div class="about">
-
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop">
-
-        <div class="about-content">
-
-          <h2>Passion for Great Food</h2>
-
-          <p>
-            At Restaurant, we believe that food creates unforgettable
-            memories. Our chefs use premium ingredients and modern
-            cooking techniques to deliver exceptional taste.
-          </p>
-
-          <p>
-            Whether it's a family dinner, romantic date, or celebration,
-            we provide a warm and luxurious dining atmosphere.
-          </p>
-
-          <a href="#" class="btn-primary">Read More</a>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- FOOTER -->
-
-    <footer>
-
-      <h2>Restaurant</h2>
-
-      <p>123 Culinary Street, Food City</p>
-
-      <p>Open Daily: 10 AM - 11 PM</p>
-
-      <p>+91 8086035507</p>
-
-    </footer>
-
-  </div>
+</div>
 
 </body>
 </html>
